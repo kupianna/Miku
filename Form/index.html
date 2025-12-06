@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!---Űrlapok-->
+    <!--- Új tagek--->
+    <!---Új tulajdonságok (attr)-->
+    <!---Új CSS tulajdonságok-->
+    <!---Működési elv (Js, Jövőre)-->
+
+
+    <!---Szállítmányozás-->
+<form action="#" method="text">
+    <div>
+        <label for="vezeteknev">Vezetéknév*</label>
+        <input type="text" name="vezeteknev" id="vezeteknev" placeholder="(pl.: Joó, Kováts, Lovasi)" required>
+    </div>
+    <div>
+        <label for="keresztnev">Keresztnév*</label>
+        <input type="text" name="keresztnev" id="keresztnev" placeholder="(pl.: Anna,Gábor, László)" required>
+    </div>
+    <div>
+        <label for="email">Email cím</label>
+        <input type="email" name="email"
+        id="email" placeholder="pl. valaki@gmail.com" required>
+    </div>
+    <div>
+    <label for="telefonszam">Telefonszám</label>
+    <input type="tel" name="telefonszam" id="telefonszam" placeholder="(+36-20/30/70)">
+    </div>
+     <div>
+    <label for="iranyitoszam">Irányítószám</label>
+    <input type="number" name="iranyitoszam" id="iranyitoszam" placeholder="(4 jegyű)">
+    </div>
+
+    <div>
+        <select name="varos" id="varos">
+            <option value="-">"Kérlek válassz!"</option>
+            <option value="bu">Budapest</option>
+            <option value="ke"> Kecskemét</option>
+            <option value="sze"> Szeged</option>
+            <option value="szf"> Széksefehérvár</option>
+        </select>
+    </div>
+    <div>
+        <label>Kérsz-e házhoz szállítást?</label>
+        <label for="igen">Igen</label>
+        <input type="radio" name="hazhozcsoport" id="igen">
+         <label for="nem">Nem</label>
+        <input type="radio" name="hazhozcsoport" id="nem">       
+    </div>
+
+    <div>
+        <label>Mikor tudnád átvenni? (többet is megadhatsz)</label>
+        <label for="ma"> Mai napon</label>
+        <input type="checkbox" name="atvetel-csoport" id="ma">
+         <label for="holnap"> Holnapi napon</label>
+        <input type="checkbox" name="atvetel-csoport" id="holnap">
+        
+    </div>
+
+    <div>
+        <label for="szuletesi-datum">Születési dátum</label>
+        <input type="date" name="szuletesi-datum" id="szuletesi-datum">
+    </div>
+
+    <div>
+        <label for="csomiszin">Milyen színű csomagolást szeretnél?</label>
+        <input type="color" name="csomiszin" id="csomiszin"> 
+    </div>
+
+    <div>
+        <label for="jelszo">Jelszó</label>
+        <input type="password" name="jelszo" id="jelszo">
+    </div>
+    <div>
+        <label for="file">Tölts fel egy fotót</label>
+        <input type="file" name="foto" id="foto">
+    </div>
+
+
+    <input type="button" value="Kattints">
+    <input type="reset" value="Visszaállítás">
+    <input type="submit" value="Küldés">
+    <input type="szemelyes" value="Direkt üzenet" disabled>
+</form>
+</body>
+</html>
